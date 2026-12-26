@@ -2,6 +2,8 @@
 
 The Catalogue is a rich index of files and file content.
 
+The Catalogue is an [OpenSkills project](https://www.openskills.org/projects/catalogue/).
+
 ## Purpose
 
 The aim of the Catalogue is to build and maintain a catalogue
@@ -54,3 +56,16 @@ across multiple hosts on a local network.
 
 - [Conceptual model](MODEL.md)
 - [Guidance for coding agents](AGENTS.md)
+
+## Copyright and licensing
+
+Copyright © 2026 Bruce Badger
+
+The Catalogue software is licensed under the GNU Affero General
+Public License, version 3 or later (`AGPL-3.0-or-later`).
+See [LICENSE](LICENSE).
+
+The documentation, including the conceptual model and interface
+specifications, is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (`CC-BY-SA-4.0`).
+See [LICENSE-DOCUMENTATION](LICENSE-DOCUMENTATION).

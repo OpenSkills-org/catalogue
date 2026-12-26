@@ -38,6 +38,18 @@ Raise material ambiguities rather than silently resolving them.
 - Prefer deterministic software for routine operations. Use AI
   where it provides a demonstrable benefit.
 
+## Licensing
+
+Include an appropriate copyright notice and the following SPDX
+identifier in new source files where the file format permits it.
+
+    SPDX-License-Identifier: AGPL-3.0-or-later
+
+Check that each dependency's licence is compatible with the
+Catalogue's licence for the intended use.
+
+The documentation is licensed under CC BY-SA 4.0 (`CC-BY-SA-4.0`).
+
 ## Data Protection
 
 - Never modify, move or delete source data as part of discovery
@@ -62,7 +74,13 @@ Raise material ambiguities rather than silently resolving them.
 
 ## Working with the Project Owner
 
+Treat requests for opinions, recommendations or assessments as
+discussion, even when an accompanying brief gives instructions.
+Agreement on a proposal does not authorise implementation.
+
 For substantial work, propose an approach before implementation.
+Wait for explicit authorisation before making changes. Once
+authorised, work autonomously within the agreed scope.
 
 Explain significant design decisions, alternatives and trade-offs.
 Distinguish established facts from assumptions.
@@ -76,5 +94,6 @@ On completion, report:
 
 Do not claim that untested functionality has been verified.
 
-Do not push changes to a remote repository without explicit
-authorisation.
+Give the project owner an opportunity to preview and discuss
+the changes. Obtain explicit authorisation before committing,
+pushing or publishing them.
